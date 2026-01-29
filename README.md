@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sobit. Welcome to my GitHub!
+ 
+Java Backend Developer | Cybersecurity Student | DevOps (Fundamentals)  
 
-<!--
-**bitso-iv/bitso-iv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Studying cybersecurity
+- Strong knowledge of Java Core
+- Currently learning the Spring ecosystem
+- Focused on secure backend development
 
-Here are some ideas to get you started:
+## Tech Stack
+- Java (Core, OOP, Collections, Multithreading)
+- Spring / Spring Boot (learning)
+- Linux
+- Networking (TCP/IP, DNS, SSH)
+- System Administration
+- Azure Cloud Computing (Fundamentals)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+- Backend development
+- Infrastructure security
+- DevOps & cloud fundamentals
+
+## Currently
+- Improving Spring and backend architecture skills
+- Practicing Linux and networking
+- Exploring secure backend design principles
+
+## Goals
+- Grow as a Java Backend / DevSecOps engineer
+- Build clean, structured, and secure solutions
